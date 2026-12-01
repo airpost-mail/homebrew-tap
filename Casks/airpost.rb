@@ -9,9 +9,9 @@
 cask "airpost" do
   arch arm: "-AppleSilicon"
 
-  version "0.1.3"
-  sha256 arm:   "e3e9a74c02fd67bf0b996c50a32b01c8b0c7045eba39884a3964d89cb15a0a50",
-         intel: "0059b09014175898bd92cdb365dd97835d9549fb3e1b6f2d9e3f4aa2d8585caa"
+  version "0.1.4"
+  sha256 arm:   "f573f2f8bfc6f998ffa23febb89946558906d5b0be17fd808ef10f59e70e178f",
+         intel: "a62c65c571881173726dd3a949041a293af5d60b35c4f38197328259f5f727b0"
 
   url "https://github.com/airpost-mail/airpost/releases/download/desktop-v#{version}/Airpost#{arch}.zip"
   name "Airpost"
